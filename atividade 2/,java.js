@@ -1,6 +1,5 @@
 let nome;
-let anoNascimento; // Criamos uma nova variável para guardar o ano
+let anoNascimento; 
 
-// variáveis acima, código abaixo
-nome = prompt("olá! qual o seu nome?");
+nome = prompt("Olá! Qual o seu nome?");
 anoNascimento = prompt(nome + ", em que ano você nasceu?");
